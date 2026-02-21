@@ -1,0 +1,22 @@
+# Compiled binaries
+*.exe
+*.out
+dpi_engine
+
+# Build directories
+build/
+bin/
+
+# Generated PCAP output files
+output.pcap
+result.pcap
+filtered.pcap
+
+# IDE files
+.vscode/
+*.user
+.vs/
+
+# Object files
+*.o
+*.obj
